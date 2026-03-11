@@ -1,6 +1,6 @@
 \# Lab Git - Nguyen Van Hoang
 
-Môn h?c: Nh?p môn DevOps
+MÃ´n há»c: Láº­p trÃ¬nh Web
 
-Môn h?c: L?p trình Web
+Mï¿½n h?c: L?p trï¿½nh Web
 
