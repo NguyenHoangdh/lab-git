@@ -1,3 +1,6 @@
-"# Lab Git - Nguyen Van Hoang" 
-"M“n h?c: Nh?p m“n Devops" 
-"M“n h?c: L?p trnh Web" 
+\# Lab Git - Nguyen Van Hoang
+
+Môn h?c: Nh?p môn DevOps
+
+Môn h?c: L?p trình Web
+
