@@ -1,6 +1,3 @@
-\# Lab Git - Nguyen Van Hoang
 
-Môn học: Nhập môn DevOps
-
-M�n h?c: L?p tr�nh Web
-
+# Lab Git - Nguyen Van Hoang
+Môn học: Lập trình Web
